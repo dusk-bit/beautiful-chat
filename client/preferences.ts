@@ -165,7 +165,9 @@ export const DEFAULT_PREFERENCES: Readonly<EnhancerPreferences> = {
   codeFont: "code",
   customCodeFont: "",
   textScale: 1,
-  frostedGlass: true,
+  // Off by default: a backdrop blur on every card keeps the GPU busy on a
+  // long, idle chat. See client/components/frosted.ts.
+  frostedGlass: false,
   hostFonts: false,
   lineSpacing: "compact",
   pointerGlow: true,

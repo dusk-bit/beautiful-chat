@@ -672,7 +672,7 @@ export function BeautifulChatSettingsPage({ theme }: PluginSurfaceProps) {
             />
             <ToggleRow
               title="Frosted glass"
-              description="Blur card backgrounds where supported. Disable this setting for solid surfaces."
+              description="Blur card backgrounds where supported. Off by default: the blur keeps the GPU busy on long chats."
               value={preferences.frostedGlass}
               onChange={(frostedGlass) => updateEnhancerPreferences({ frostedGlass })}
               tokens={tokens}

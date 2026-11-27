@@ -204,7 +204,7 @@ Devicon brand marks, and the file-manager link.
 | Appearance | Code font | Use Iosevka with ligatures, Iosevka with each symbol separate, or any installed font family. A custom font takes priority over Paseo's; otherwise a code font set in Paseo takes priority when Use Paseo fonts is on. |
 | Appearance | Text size | Small (90%), Default, Large (115%), or XL (130%) for every text style the plugin draws, including code and line heights. Icons keep their size. |
 | Appearance | Line spacing | Keep the original spacing with Compact. Balanced adds 15% and Spacious adds 30%. |
-| Appearance | Frosted glass | Blur card backgrounds where supported, or use solid surfaces. |
+| Appearance | Frosted glass | Blur card backgrounds where supported. Off by default, since the blur keeps the GPU busy on long chats. |
 | Appearance | Pointer glow | Show a light under the pointer on cards on desktop and web. Reduced motion disables this effect. |
 | Replies | Assistant markdown | Style headings, lists, tables, code, and images, including local files through the daemon. Replies with Mermaid diagrams or generative-UI (`ui`/`app`) blocks are handed back to Paseo or their plugin automatically. Disable this setting for Paseo's native file-path links and Fork footer. |
 | Replies | Markdown style | Choose Document, Compact, or Terminal. This choice is disabled when Assistant markdown is off. |

@@ -101,7 +101,7 @@ test("iOS defaults enable both styled text renderers", () => {
   const { preferences: p } = harness("ios");
   assert.equal(p.getEnhancerPreferences().assistantMarkdown, true);
   assert.equal(p.getEnhancerPreferences().enhancedUserBubble, true);
-  assert.equal(p.getEnhancerPreferences().frostedGlass, true);
+  assert.equal(p.getEnhancerPreferences().frostedGlass, false);
 });
 
 for (const platform of ["android", "web"]) {
